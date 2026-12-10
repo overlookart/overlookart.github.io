@@ -1,5 +1,5 @@
-@import "background";
-@import "markdown_nice";
+@use "background";
+@use "markdown_nice";
 
 #TableOfContents ol{
     list-style-type: none;
