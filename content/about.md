@@ -25,6 +25,7 @@ tags:
 <div class="rounded-xl border border-gray-500/35 p-4"><div class="text-sm opacity-70">2025-08-15</div><div class="font-semibold my-1.5">Pagefind 搜索</div><div>使用 <a href="https://pagefind.app">Pagefind</a> 实现搜索功能</div></div>
 <div class="rounded-xl border border-gray-500/35 p-4"><div class="text-sm opacity-70">2026-7-10</div><div class="font-semibold my-1.5">Infographic 图表</div><div>接入 <a href="https://infographic.antv.vision">Infographic</a> 图表</div></div>
 <div class="rounded-xl border border-gray-500/35 p-4"><div class="text-sm opacity-70">2026-10-27</div><div class="font-semibold my-1.5">KaTeX 数学公式</div><div>接入 <a href="https://katex.org">KaTeX</a> 数学公式渲染</div></div>
+<div class="rounded-xl border border-gray-500/35 p-4"><div class="text-sm opacity-70">2026-12-14</div><div class="font-semibold my-1.5">Umami 统计与预加载</div><div>接入 <a href="https://umami.is">Umami</a> 网站统计，并使用 <a href="https://instant.page">instant.page</a> 预加载链接</div></div>
 </div>
 
 ## 网站信息
