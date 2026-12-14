@@ -2,6 +2,9 @@
 
 @config './tailwind.config.js';
 
+/* 站点内容位于主题目录之外，需显式扫描，否则内容中的类名不会生成 */
+@source "../../content";
+
 /*
   The default border color has changed to `currentColor` in Tailwind CSS v4,
   so we've added these compatibility styles to make sure everything still

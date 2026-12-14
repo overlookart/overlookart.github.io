@@ -1,16 +1,12 @@
-<div>网站信息</div>
-<p>标题: {{ .Site.Title }}</p>
-<p>BaseURL: {{ .Site.BaseURL }}</p>
-
-<!-- <p>网站配置: {{ .Site.Config }}</p> -->
-<p>站点语言: {{ .Site.Language }}</p>
-<p>版权声明: {{ .Site.Copyright }}</p>
-<p>语言前缀URL: {{ .Site.LanguagePrefix }}</p>
-<p>最后修改日期: {{ .Site.Lastmod }}</p>
-<!-- <p>{{ .Site.MainSections }}</p> -->
-<!-- <p>菜单: {{ .Site.Menus }}</p> -->
-<!-- <p>自定义参数: {{ .Site.Params }}</p> -->
-<!-- <p>常规页面: {{ .Site.RegularPages }}</p> -->
-<p>分组: {{ .Site.Sections }}</p>
-<p>术语: {{ .Site.Taxonomies }}</p>
-<p>所有页面: {{ .Site.Pages }}</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin:24px 0;">
+<div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:16px;"><div style="font-size:.85em;opacity:.7;">标题</div><div style="font-weight:600;margin-top:6px;">{{ .Site.Title }}</div></div>
+<div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:16px;"><div style="font-size:.85em;opacity:.7;">主题名称</div><div style="font-weight:600;margin-top:6px;">Overlookart</div></div>
+<div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:16px;"><div style="font-size:.85em;opacity:.7;">BaseURL</div><div style="font-weight:600;margin-top:6px;word-break:break-all;">{{ .Site.BaseURL }}</div></div>
+<div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:16px;"><div style="font-size:.85em;opacity:.7;">站点语言</div><div style="font-weight:600;margin-top:6px;">{{ .Site.Language.Lang }}</div></div>
+<div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:16px;"><div style="font-size:.85em;opacity:.7;">版权声明</div><div style="font-weight:600;margin-top:6px;">{{ .Site.Copyright }}</div></div>
+<div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:16px;"><div style="font-size:.85em;opacity:.7;">语言前缀 URL</div><div style="font-weight:600;margin-top:6px;">{{ .Site.LanguagePrefix }}</div></div>
+<div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:16px;"><div style="font-size:.85em;opacity:.7;">最后修改日期</div><div style="font-weight:600;margin-top:6px;">{{ dateFormat "2006-01-02" .Site.Lastmod }}</div></div>
+<div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:16px;"><div style="font-size:.85em;opacity:.7;">分组数量</div><div style="font-weight:600;margin-top:6px;">{{ len .Site.Sections }}</div></div>
+<div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:16px;"><div style="font-size:.85em;opacity:.7;">术语数量</div><div style="font-weight:600;margin-top:6px;">{{ len .Site.Taxonomies }}</div></div>
+<div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:16px;"><div style="font-size:.85em;opacity:.7;">页面总数</div><div style="font-weight:600;margin-top:6px;">{{ len .Site.Pages }}</div></div>
+</div>
