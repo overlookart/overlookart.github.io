@@ -1,12 +1,12 @@
-<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin:24px 0;">
-<div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:16px;"><div style="font-size:.85em;opacity:.7;">标题</div><div style="font-weight:600;margin-top:6px;">{{ .Site.Title }}</div></div>
-<div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:16px;"><div style="font-size:.85em;opacity:.7;">主题名称</div><div style="font-weight:600;margin-top:6px;">Overlookart</div></div>
-<div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:16px;"><div style="font-size:.85em;opacity:.7;">BaseURL</div><div style="font-weight:600;margin-top:6px;word-break:break-all;">{{ .Site.BaseURL }}</div></div>
-<div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:16px;"><div style="font-size:.85em;opacity:.7;">站点语言</div><div style="font-weight:600;margin-top:6px;">{{ .Site.Language.Lang }}</div></div>
-<div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:16px;"><div style="font-size:.85em;opacity:.7;">版权声明</div><div style="font-weight:600;margin-top:6px;">{{ .Site.Copyright }}</div></div>
-<div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:16px;"><div style="font-size:.85em;opacity:.7;">语言前缀 URL</div><div style="font-weight:600;margin-top:6px;">{{ .Site.LanguagePrefix }}</div></div>
-<div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:16px;"><div style="font-size:.85em;opacity:.7;">最后修改日期</div><div style="font-weight:600;margin-top:6px;">{{ dateFormat "2006-01-02" .Site.Lastmod }}</div></div>
-<div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:16px;"><div style="font-size:.85em;opacity:.7;">分组数量</div><div style="font-weight:600;margin-top:6px;">{{ len .Site.Sections }}</div></div>
-<div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:16px;"><div style="font-size:.85em;opacity:.7;">术语数量</div><div style="font-weight:600;margin-top:6px;">{{ len .Site.Taxonomies }}</div></div>
-<div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:16px;"><div style="font-size:.85em;opacity:.7;">页面总数</div><div style="font-weight:600;margin-top:6px;">{{ len .Site.Pages }}</div></div>
+<div class="grid grid-cols-[repeat(auto-fill,minmax(240px,1fr))] gap-4 my-6">
+<div class="border border-[rgba(128,128,128,.35)] rounded-xl p-4"><div class="text-[.85em] opacity-70">标题</div><div class="font-semibold mt-1.5">{{ .Site.Title }}</div></div>
+<div class="border border-[rgba(128,128,128,.35)] rounded-xl p-4"><div class="text-[.85em] opacity-70">主题名称</div><div class="font-semibold mt-1.5">Overlookart</div></div>
+<div class="border border-[rgba(128,128,128,.35)] rounded-xl p-4"><div class="text-[.85em] opacity-70">BaseURL</div><div class="font-semibold mt-1.5 break-all">{{ .Site.BaseURL }}</div></div>
+<div class="border border-[rgba(128,128,128,.35)] rounded-xl p-4"><div class="text-[.85em] opacity-70">站点语言</div><div class="font-semibold mt-1.5">{{ .Site.Language.Lang }}</div></div>
+<div class="border border-[rgba(128,128,128,.35)] rounded-xl p-4"><div class="text-[.85em] opacity-70">版权声明</div><div class="font-semibold mt-1.5">{{ .Site.Copyright }}</div></div>
+<div class="border border-[rgba(128,128,128,.35)] rounded-xl p-4"><div class="text-[.85em] opacity-70">语言前缀 URL</div><div class="font-semibold mt-1.5">{{ .Site.LanguagePrefix }}</div></div>
+<div class="border border-[rgba(128,128,128,.35)] rounded-xl p-4"><div class="text-[.85em] opacity-70">最后修改日期</div><div class="font-semibold mt-1.5">{{ dateFormat "2006-01-02" .Site.Lastmod }}</div></div>
+<div class="border border-[rgba(128,128,128,.35)] rounded-xl p-4"><div class="text-[.85em] opacity-70">分组数量</div><div class="font-semibold mt-1.5">{{ len .Site.Sections }}</div></div>
+<div class="border border-[rgba(128,128,128,.35)] rounded-xl p-4"><div class="text-[.85em] opacity-70">术语数量</div><div class="font-semibold mt-1.5">{{ len .Site.Taxonomies }}</div></div>
+<div class="border border-[rgba(128,128,128,.35)] rounded-xl p-4"><div class="text-[.85em] opacity-70">页面总数</div><div class="font-semibold mt-1.5">{{ len .Site.Pages }}</div></div>
 </div>

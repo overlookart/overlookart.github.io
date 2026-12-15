@@ -1684,6 +1684,9 @@
       margin-bottom: 0;
     }
   }
+  .mt-1\.5 {
+    margin-top: calc(var(--spacing) * 1.5);
+  }
   .mt-2 {
     margin-top: calc(var(--spacing) * 2);
   }
@@ -1978,6 +1981,9 @@
   .border-\[\#243c5a\] {
     border-color: #243c5a;
   }
+  .border-\[rgba\(128\,128\,128\,\.35\)\] {
+    border-color: rgba(128,128,128,.35);
+  }
   .border-amber-300 {
     border-color: var(--color-amber-300);
   }
@@ -2148,6 +2154,9 @@
     font-size: var(--text-sm);
     line-height: var(--tw-leading, var(--text-sm--line-height));
   }
+  .text-\[\.85em\] {
+    font-size: .85em;
+  }
   .text-\[30px\] {
     font-size: 30px;
   }
@@ -2157,6 +2166,9 @@
   .font-semibold {
     --tw-font-weight: var(--font-weight-semibold);
     font-weight: var(--font-weight-semibold);
+  }
+  .break-all {
+    word-break: break-all;
   }
   .text-gray-500 {
     color: var(--color-gray-500);
