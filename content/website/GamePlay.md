@@ -27,3 +27,7 @@ author: "OverLookArt"
 ## Game
 
 * [空王座](https://muselabs.co/empty-throne)
+
+## 游戏下载
+
+* [byruthub](https://byruthub.org):一个俄罗斯的游戏下载站 

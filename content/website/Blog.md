@@ -17,4 +17,7 @@ description: "文章描述"
 author: "OverLookArt"
 ---
 
-* [不死鸟的博客](https://iui.su)
+* [不死鸟的博客](https://iui.su):每日分享
+* [坐看云起时](https://www.dot1q.cn):每日精选 Github 精品开源项目
+* [碎言的博客](https://suiyan.cc): 页面的打开特效
+* [obaby的博客](https://zhongxiaojie.cn)
