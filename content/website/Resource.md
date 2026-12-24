@@ -35,3 +35,8 @@ author: "OverookArt"
 ## 多平台应用下载
 
 [softonic](https://en.softonic.com) 
+
+
+## 开源软件下载
+
+[FossNest](https://fossnest.org/zh-CN '收录 3,000+ 个 GitHub 热门开源项目，自动整理 Windows、macOS、Linux、Android、鸿蒙和浏览器扩展的官方安装包')

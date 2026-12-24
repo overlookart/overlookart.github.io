@@ -17,13 +17,13 @@ description: "文章描述"
 author: "OverookArt"
 ---
 
-## 工具集合  
+## 工具箱  
 
-> [IT工具箱](https://it-tools.tech)  
-> [UFreeTools](https://www.ufreetools.com/zh/)  
-> [Cyberchef](https://cyberchef.org)
-> [在线工具](https://tool.lu "在线工具")  
-> [编码加解密](https://www.toolhelper.cn)  
+* [IT工具箱](https://it-tools.tech "为开发人员收集方便的在线工具")  
+* [UFreeTools](https://www.ufreetools.com/ "集成了多种高效、实用工具的在线平台，涵盖开发、设计、文本、图像、网络、密码和日常生活等多个领域")  
+* [在线工具](https://tool.lu "在线工具")  
+* [锤子在线工具](https://www.toolhelper.cn)
+* [NOVIP 大学生免费工具箱](https://novip.site)  
 
 
 ## Linux命令大全  
