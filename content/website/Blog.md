@@ -21,3 +21,4 @@ author: "OverLookArt"
 * [坐看云起时](https://www.dot1q.cn):每日精选 Github 精品开源项目
 * [碎言的博客](https://suiyan.cc): 页面的打开特效
 * [obaby的博客](https://zhongxiaojie.cn)
+* [徐结华的博客](https://xu219.cn): 很好看的水滴波纹效果
